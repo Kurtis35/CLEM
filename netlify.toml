@@ -1,0 +1,13 @@
+[build]
+  base    = "."
+  command = "pnpm install --frozen-lockfile && pnpm --filter @workspace/clemplumbers run build:netlify"
+  publish = "artifacts/clemplumbers/dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+  PNPM_VERSION = "9"
+
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200
