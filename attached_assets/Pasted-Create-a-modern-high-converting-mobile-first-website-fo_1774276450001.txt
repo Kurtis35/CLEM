@@ -1,0 +1,114 @@
+Create a modern, high-converting, mobile-first website for a professional plumbing company called ClemPlumbers. The design must feel premium, trustworthy, and clean, suitable for a R5000+ custom website.
+
+Use a strong UI/UX approach with smooth animations, clear hierarchy, and conversion-focused sections.
+
+🎨 DESIGN STYLE:
+Minimal, modern, and professional
+Color palette: Deep blue (#0A2540), white, light grey, with accents of bright blue or teal
+Rounded cards, soft shadows, glassmorphism where appropriate
+Smooth scroll animations and hover effects
+Icons for services (clean, line-style icons)
+🧠 UX STRUCTURE (IMPORTANT)
+1. HERO SECTION (Above the fold)
+Big headline:
+"Reliable Plumbing Solutions You Can Trust"
+Subtext:
+"Fast, affordable, and professional plumbing services for homes and businesses."
+CTA buttons:
+"Call Now"
+"Get a Free Quote"
+Background: subtle plumbing-related image or gradient overlay
+2. TRUST / SOCIAL PROOF
+Short section:
+"Trusted by homeowners across Western Cape"
+Add fake placeholder reviews (5 stars UI)
+Badges: “Fast Response”, “Affordable Pricing”, “Professional Service”
+3. SERVICES SECTION (Grid layout)
+
+Display services in modern cards with icons:
+
+Emergency Plumbing Repairs
+Boiler Installations & Repairs
+Bathroom Remodeling & Maintenance
+Central Heating Systems
+Drainage Services
+Leak Repairs
+Water Pump Installation
+Irrigation Systems
+Tiling
+Painting
+
+Each card should have:
+
+Icon
+Title
+Short description
+Hover animation
+4. WHY CHOOSE US (VERY IMPORTANT)
+
+Split section with icons:
+
+✔ Customer Satisfaction Guaranteed
+✔ High-Quality Workmanship
+✔ Fast Response Times
+✔ Competitive Pricing
+
+Add visual icons and clean layout
+
+5. ABOUT SECTION
+
+Short professional paragraph:
+
+"ClemPlumbers is dedicated to delivering reliable, high-quality plumbing solutions for residential and commercial clients. We pride ourselves on efficiency, professionalism, and long-lasting results."
+
+6. SERVICE AREA
+Highlight:
+"Serving the Western Cape"
+Optional map-style design element
+7. CALL TO ACTION SECTION
+
+Big bold section:
+
+"Need a plumber right now?"
+"We’re ready to help — fast and affordable."
+
+Buttons:
+
+Call Now
+WhatsApp Us
+8. CONTACT SECTION
+
+Clean layout with icons:
+
+📞 065 881 5948
+📞 060 916 8375
+📧 gradiecheza@gmail.com
+
+Add:
+
+Contact form (Name, Phone, Message)
+9. FOOTER
+Company name
+Services quick links
+Contact info
+Copyright
+⚡ EXTRA FEATURES (MAKE IT PREMIUM)
+Sticky navigation bar
+Floating WhatsApp button
+Click-to-call buttons on mobile
+Smooth scrolling
+Micro animations on hover
+Fast loading optimized layout
+📱 MOBILE FIRST
+
+Ensure the design looks clean and premium on mobile devices first.
+
+🎯 GOAL
+
+The website must:
+
+Build trust instantly
+Look high-end and modern
+Convert visitors into calls/messages
+
+Avoid generic templates. Make it feel custom-built and professional.

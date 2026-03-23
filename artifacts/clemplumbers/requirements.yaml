@@ -1,0 +1,17 @@
+packages:
+  "framer-motion": "For premium scroll reveal animations and micro-interactions"
+  "react-hook-form": "For the contact form state management"
+  "@hookform/resolvers": "For zod validation integration"
+  "zod": "For contact form schema validation"
+
+images:
+  - path: "artifacts/clemplumbers/public/images/hero-bg.png"
+    description: "Deep navy blue abstract background with subtle water flow and geometric pipe motifs, premium, dark, professional"
+    aspect_ratio: "16:9"
+  - path: "artifacts/clemplumbers/public/images/about-plumber.png"
+    description: "Professional plumber in clean uniform smiling in a modern bright bathroom, trustworthy, high quality photography"
+    aspect_ratio: "4:3"
+
+notes:
+  - "Contact form doesn't need backend, just simulate success toast."
+  - "Using pure HTML anchor links for in-page navigation to avoid router conflicts."
