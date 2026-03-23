@@ -1,0 +1,108 @@
+You are improving an existing React + Tailwind + TypeScript website for a plumbing business called ClemPlumbers.
+
+⚠️ IMPORTANT:
+Do NOT rebuild the entire site.
+Do NOT change the structure unnecessarily.
+Your goal is to upgrade the UI/UX to a premium, modern, high-converting design worth a R5000 custom website.
+
+🎯 OBJECTIVE
+
+Transform the current design into something that:
+
+Looks modern and high-end
+Builds trust instantly
+Feels smooth and interactive
+Converts visitors into calls/messages
+⚙️ TECH STACK (DO NOT CHANGE)
+React (TypeScript)
+Tailwind CSS
+shadcn/ui structure
+
+Install if missing:
+
+framer-motion
+lucide-react
+🧩 HERO SECTION UPGRADE (MAIN FOCUS)
+
+Integrate and adapt a high-end animated hero section (hero-odyssey style), but MODIFY it for a plumbing business:
+
+Replace ALL placeholder/demo content with:
+
+Heading:
+"ClemPlumbers"
+
+Subheading:
+"Fast & Reliable Plumbing Services"
+
+Description:
+"Emergency plumbing, installations, and maintenance across the Western Cape. Fast, affordable, and professional service you can trust."
+
+❌ REMOVE NON-BUSINESS ELEMENTS
+
+Remove:
+
+Developer/demo labels (React, Tailwind, shaders, etc.)
+Hue slider controls
+Experimental UI elements not useful to customers
+✅ ADD TRUST-BASED FEATURE TAGS
+
+Add floating feature items:
+
+"24/7 Emergency – Fast Response"
+"Affordable Pricing – No Hidden Fees"
+"Trusted Service – Western Cape"
+"Quality Work – Guaranteed"
+🎨 VISUAL DESIGN IMPROVEMENTS
+Use a dark + blue gradient theme (trust-based colors)
+Add glassmorphism (blur + transparency)
+Use soft shadows and rounded elements
+Smooth animations using framer-motion
+Add subtle glowing or lighting effects (keep but refine)
+🔥 CALL-TO-ACTION IMPROVEMENTS
+
+Add strong CTA buttons:
+
+"Call Now"
+"Get Free Quote"
+
+Style:
+
+Rounded
+Blue primary button
+Hover animations (scale + glow)
+📱 MOBILE UX (VERY IMPORTANT)
+Ensure hero section is fully responsive
+Buttons must be easy to tap
+Text must scale properly
+Navigation must work smoothly on mobile
+💬 ADD FLOATING WHATSAPP BUTTON
+
+Bottom right fixed button:
+Link: https://wa.me/27658815948
+
+Style:
+
+Green background
+Rounded
+Shadow
+🧠 UX IMPROVEMENTS THROUGHOUT SITE
+Improve spacing and layout consistency
+Use consistent font sizes and hierarchy
+Add hover effects to buttons and cards
+Improve readability (contrast + padding)
+Make sections feel clean and not crowded
+🚫 DO NOT
+Do not overcomplicate the UI
+Do not add unnecessary animations
+Do not break existing functionality
+Do not remove existing sections unless clearly low quality
+🎯 FINAL RESULT
+
+The website should feel:
+
+Premium
+Modern
+Trustworthy
+Built for conversions (calls + WhatsApp)
+
+It should look like a custom-built professional website, not a tem

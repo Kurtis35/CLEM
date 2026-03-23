@@ -79,19 +79,20 @@ export function ServicesSection() {
             const Icon = service.icon;
             return (
               <Reveal key={index} delay={index * 0.05}>
-                <Card className="group h-full bg-card border-border/50 shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden cursor-default">
-                  <CardContent className="p-6">
-                    <div className="h-14 w-14 rounded-2xl bg-primary/5 text-primary flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-secondary group-hover:text-white transition-all duration-300">
+                <Card className="group h-full bg-card border-border/50 shadow-sm hover:shadow-[0_0_30px_rgba(14,165,233,0.2)] hover:-translate-y-2 transition-all duration-500 overflow-hidden cursor-default relative">
+                  <CardContent className="p-6 relative z-10">
+                    <div className="h-14 w-14 rounded-2xl bg-primary/5 text-primary flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-gradient-to-br group-hover:from-secondary group-hover:to-secondary/80 group-hover:text-white group-hover:shadow-lg transition-all duration-300">
                       <Icon className="h-7 w-7" />
                     </div>
-                    <h4 className="text-xl font-bold text-foreground mb-3 group-hover:text-secondary transition-colors">
+                    <h4 className="text-xl font-bold text-foreground mb-3 group-hover:text-secondary transition-colors duration-300">
                       {service.title}
                     </h4>
                     <p className="text-muted-foreground leading-relaxed">
                       {service.desc}
                     </p>
                   </CardContent>
-                  <div className="h-1 w-0 bg-secondary group-hover:w-full transition-all duration-500 absolute bottom-0 left-0" />
+                  <div className="h-1.5 w-0 bg-gradient-to-r from-secondary to-secondary/80 group-hover:w-full transition-all duration-500 ease-out absolute bottom-0 left-0 z-20" />
+                  <div className="absolute inset-0 bg-gradient-to-b from-transparent to-secondary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </Card>
               </Reveal>
             );

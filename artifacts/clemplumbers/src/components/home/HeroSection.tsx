@@ -1,10 +1,23 @@
 import { Reveal } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
-import { Phone, ArrowRight, ShieldCheck, Clock, Users } from "lucide-react";
+import { Phone, ArrowRight, ShieldCheck, Clock, Users, Banknote, Award } from "lucide-react";
+import { motion } from "framer-motion";
 
 export function HeroSection() {
   return (
     <section id="home" className="relative w-full min-h-[100vh] flex items-center pt-20 overflow-hidden bg-primary">
+      {/* Animated Gradient Orbs */}
+      <motion.div 
+        className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-secondary blur-[100px] -translate-y-1/2 translate-x-1/3"
+        animate={{ opacity: [0.3, 0.6, 0.3] }}
+        transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+      />
+      <motion.div 
+        className="absolute bottom-0 left-0 w-[600px] h-[600px] rounded-full bg-teal-500 blur-[120px] translate-y-1/3 -translate-x-1/3"
+        animate={{ opacity: [0.2, 0.5, 0.2] }}
+        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+      />
+
       {/* Background Image & Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
@@ -13,6 +26,45 @@ export function HeroSection() {
           className="w-full h-full object-cover opacity-30 mix-blend-overlay"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-primary/90 via-primary/95 to-primary/100" />
+      </div>
+
+      {/* Floating Feature Pills (Desktop Only) */}
+      <div className="hidden lg:block absolute inset-0 z-10 pointer-events-none">
+        <motion.div 
+          className="absolute top-[20%] left-[10%] flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white shadow-xl"
+          animate={{ y: [0, -15, 0] }}
+          transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+        >
+          <Clock className="w-4 h-4 text-secondary" />
+          <span className="text-sm font-medium">24/7 Emergency – Fast Response</span>
+        </motion.div>
+        
+        <motion.div 
+          className="absolute top-[25%] right-[10%] flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white shadow-xl"
+          animate={{ y: [0, -10, 0] }}
+          transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+        >
+          <Banknote className="w-4 h-4 text-secondary" />
+          <span className="text-sm font-medium">Affordable Pricing – No Hidden Fees</span>
+        </motion.div>
+        
+        <motion.div 
+          className="absolute bottom-[35%] left-[5%] flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white shadow-xl"
+          animate={{ y: [0, -12, 0] }}
+          transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+        >
+          <ShieldCheck className="w-4 h-4 text-secondary" />
+          <span className="text-sm font-medium">Trusted Service – Western Cape</span>
+        </motion.div>
+        
+        <motion.div 
+          className="absolute bottom-[30%] right-[8%] flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white shadow-xl"
+          animate={{ y: [0, -14, 0] }}
+          transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut", delay: 1.5 }}
+        >
+          <Award className="w-4 h-4 text-secondary" />
+          <span className="text-sm font-medium">Quality Work – Guaranteed</span>
+        </motion.div>
       </div>
 
       <div className="container relative z-10 mx-auto px-4 md:px-6">
@@ -27,7 +79,7 @@ export function HeroSection() {
           <Reveal delay={0.2}>
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-[1.1] mb-6">
               Reliable Plumbing Solutions <br className="hidden md:block" />
-              <span className="text-secondary">You Can Trust.</span>
+              <span className="text-secondary drop-shadow-sm">You Can Trust.</span>
             </h1>
           </Reveal>
 
@@ -40,27 +92,31 @@ export function HeroSection() {
 
           <Reveal delay={0.4}>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Button 
-                asChild 
-                size="lg" 
-                className="w-full sm:w-auto h-14 px-8 bg-secondary hover:bg-secondary/90 text-white rounded-full font-bold text-lg shadow-[0_0_40px_rgba(14,165,233,0.4)] hover:shadow-[0_0_60px_rgba(14,165,233,0.6)] hover:-translate-y-1 transition-all duration-300"
-              >
-                <a href="tel:0658815948">
-                  <Phone className="mr-2 h-5 w-5" />
-                  Call 065 881 5948
-                </a>
-              </Button>
-              <Button 
-                asChild 
-                size="lg" 
-                variant="outline"
-                className="w-full sm:w-auto h-14 px-8 bg-white/5 border-white/20 hover:bg-white/10 text-white rounded-full font-bold text-lg backdrop-blur-sm hover:-translate-y-1 transition-all duration-300"
-              >
-                <a href="#contact">
-                  Get a Free Quote
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </a>
-              </Button>
+              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }} className="w-full sm:w-auto">
+                <Button 
+                  asChild 
+                  size="lg" 
+                  className="w-full sm:w-auto h-14 px-8 bg-secondary hover:bg-secondary/90 text-white rounded-full font-bold text-lg shadow-[0_0_40px_rgba(14,165,233,0.4)] hover:shadow-[0_0_60px_rgba(14,165,233,0.6)] transition-all duration-300"
+                >
+                  <a href="tel:0658815948">
+                    <Phone className="mr-2 h-5 w-5" />
+                    Call 065 881 5948
+                  </a>
+                </Button>
+              </motion.div>
+              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }} className="w-full sm:w-auto">
+                <Button 
+                  asChild 
+                  size="lg" 
+                  variant="outline"
+                  className="w-full sm:w-auto h-14 px-8 bg-white/5 border-white/20 hover:bg-white/10 text-white rounded-full font-bold text-lg backdrop-blur-sm transition-all duration-300"
+                >
+                  <a href="#contact">
+                    Get a Free Quote
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </a>
+                </Button>
+              </motion.div>
             </div>
           </Reveal>
 

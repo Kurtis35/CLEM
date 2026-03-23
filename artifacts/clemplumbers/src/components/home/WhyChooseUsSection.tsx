@@ -27,8 +27,15 @@ export function WhyChooseUsSection() {
 
   return (
     <section className="py-24 bg-primary text-white overflow-hidden relative">
+      {/* Subtle Dot Pattern */}
+      <div 
+        className="absolute inset-0 opacity-10 pointer-events-none" 
+        style={{ backgroundImage: 'radial-gradient(circle at center, #ffffff 1px, transparent 1px)', backgroundSize: '32px 32px' }} 
+      />
+      
       {/* Decorative background circle */}
-      <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none" />
+      <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-secondary/15 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-secondary/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/3 pointer-events-none" />
       
       <div className="container mx-auto px-4 md:px-6 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
@@ -44,12 +51,12 @@ export function WhyChooseUsSection() {
               </p>
               
               <div className="flex gap-4">
-                <div className="h-20 w-32 rounded-2xl bg-white/10 border border-white/20 flex flex-col items-center justify-center backdrop-blur-sm">
-                  <span className="text-3xl font-bold text-secondary">A+</span>
+                <div className="h-20 w-32 rounded-2xl bg-white/5 border border-white/10 flex flex-col items-center justify-center backdrop-blur-md shadow-xl hover:bg-white/10 transition-colors">
+                  <span className="text-3xl font-bold text-secondary drop-shadow-md">A+</span>
                   <span className="text-xs text-white/70 uppercase tracking-wider mt-1">Rating</span>
                 </div>
-                <div className="h-20 w-32 rounded-2xl bg-white/10 border border-white/20 flex flex-col items-center justify-center backdrop-blur-sm">
-                  <span className="text-3xl font-bold text-secondary">24/7</span>
+                <div className="h-20 w-32 rounded-2xl bg-white/5 border border-white/10 flex flex-col items-center justify-center backdrop-blur-md shadow-xl hover:bg-white/10 transition-colors">
+                  <span className="text-3xl font-bold text-secondary drop-shadow-md">24/7</span>
                   <span className="text-xs text-white/70 uppercase tracking-wider mt-1">Support</span>
                 </div>
               </div>
@@ -61,9 +68,9 @@ export function WhyChooseUsSection() {
               const Icon = point.icon;
               return (
                 <Reveal key={i} delay={i * 0.1} direction="up">
-                  <div className="bg-white/5 border border-white/10 backdrop-blur-md p-6 rounded-2xl hover:bg-white/10 transition-colors duration-300">
-                    <div className="h-12 w-12 rounded-full bg-secondary flex items-center justify-center mb-4">
-                      <Icon className="text-white h-6 w-6" />
+                  <div className="group bg-white/5 border border-white/10 backdrop-blur-xl p-6 rounded-2xl hover:bg-white/10 hover:border-white/20 transition-all duration-300 shadow-xl hover:-translate-y-1">
+                    <div className="h-14 w-14 rounded-full bg-secondary/90 border border-secondary flex items-center justify-center mb-5 shadow-[0_0_15px_rgba(14,165,233,0.5)] group-hover:scale-110 transition-transform duration-300">
+                      <Icon className="text-white h-7 w-7" />
                     </div>
                     <h4 className="text-xl font-bold mb-2">{point.title}</h4>
                     <p className="text-white/70 text-sm leading-relaxed">{point.desc}</p>
